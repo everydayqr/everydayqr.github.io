@@ -1,0 +1,1 @@
+# everydayqr.github.io
